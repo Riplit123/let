@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Военные письма — Экран</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    /* На большом экране письма крупнее */
+    .letter { width: 16vmin; }
+  </style>
+</head>
+<body class="display-mode">
+  <div id="scene">
+    <canvas id="particles"></canvas>
+    <div id="letters-layer"></div>
+  </div>
+
+  <div id="video-layer">
+    <video id="video-el" src="/videos/open.mp4" muted playsinline preload="auto"></video>
+  </div>
+
+  <div id="letter-layer">
+    <div class="paper">
+      <div id="paper-content" class="paper-content"></div>
+    </div>
+  </div>
+
+  <div id="fade"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
